@@ -1,0 +1,47 @@
+{
+  "label": "v1.0.0",
+  "cacheName": "axiom-shell-v1.0.0-c105e8f1f0e144c1",
+  "digest": "c105e8f1f0e144c1",
+  "assets": [
+    {
+      "path": "assets/index-BK4V41QM.css",
+      "sha256": "9dfe1d6966033a630b471e8969b305dac78b4734051977d697f68cc06b468a88",
+      "bytes": 4170
+    },
+    {
+      "path": "assets/index-DNbvfgqT.js",
+      "sha256": "65a97512e9d57a1434b3453fad872b2266bbea4baccec504a107c965639ef403",
+      "bytes": 40066
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "180d3dbda67fe4ecf2a37d5d4d9eee6d7ee3cb3a16df4c77d3d03f047acfcd6d",
+      "bytes": 754
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "fcd10d7a558548e6d92c7cf3e239a3589c9dce671bd1553c594aaf3ba4844d3c",
+      "bytes": 849
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "3d635ef67862f7a5de5eacd5474b590713298e774abfc5d02940437bf11a6b77",
+      "bytes": 3572
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "sha256": "3d635ef67862f7a5de5eacd5474b590713298e774abfc5d02940437bf11a6b77",
+      "bytes": 3572
+    },
+    {
+      "path": "index.html",
+      "sha256": "77fe86c51c2711f7316dbeff396855f0a10594412c1953492009a65459e66e29",
+      "bytes": 951
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "7b900479a50c0dce77aaaeaad0b31dbf1324e7b36158189055ba94af8fcf59fe",
+      "bytes": 647
+    }
+  ]
+}
